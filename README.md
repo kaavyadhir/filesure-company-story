@@ -1,5 +1,7 @@
 # Filings Story
+## Live Demo
 
+[View the deployed application](https://filesure-company-story-lac.vercel.app/)
 Turns a company's corporate filings into a story a business owner can read in
 about a minute — and shows every data-quality problem in the file rather than
 quietly smoothing it over.
