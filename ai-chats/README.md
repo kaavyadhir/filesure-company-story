@@ -9,9 +9,3 @@ the prompts, the analysis, the review rounds, and the defects found and
 fixed between them.
 
 The matching share links are submitted with the project.
-
-## Files
-
-| File | What it covers |
-| --- | --- |
-| `filesure-build-chat.md` | Analysis of the supplied filings data, the build, and the review rounds that followed |
